@@ -1,0 +1,300 @@
+{
+  "missing": {
+    "nan_or_inf_values_in_signals": 0,
+    "missing_age": 0,
+    "missing_sex": 0
+  },
+  "splits": {
+    "train": {
+      "records": 17084,
+      "patients": 14823,
+      "female_pct": 48.0,
+      "age_median": 61.0,
+      "age_q1": 50.0,
+      "age_q3": 72.0,
+      "age_min": 2.0,
+      "records_age_over_89": 212,
+      "class_counts": {
+        "CD": 3907,
+        "HYP": 2119,
+        "MI": 4379,
+        "NORM": 7596,
+        "STTC": 4186
+      }
+    },
+    "val": {
+      "records": 2146,
+      "patients": 1917,
+      "female_pct": 48.1,
+      "age_median": 62.0,
+      "age_q1": 49.25,
+      "age_q3": 73.0,
+      "age_min": 3.0,
+      "records_age_over_89": 41,
+      "class_counts": {
+        "CD": 495,
+        "HYP": 268,
+        "MI": 540,
+        "NORM": 955,
+        "STTC": 528
+      }
+    },
+    "test": {
+      "records": 2158,
+      "patients": 1877,
+      "female_pct": 48.6,
+      "age_median": 63.0,
+      "age_q1": 50.0,
+      "age_q3": 74.0,
+      "age_min": 4.0,
+      "records_age_over_89": 32,
+      "class_counts": {
+        "CD": 496,
+        "HYP": 262,
+        "MI": 550,
+        "NORM": 963,
+        "STTC": 521
+      }
+    }
+  },
+  "estimate_and_95ci": {
+    "cnn_auroc": [
+      0.9112,
+      0.9025,
+      0.9184
+    ],
+    "cnn_f1": [
+      0.6843,
+      0.6694,
+      0.6984
+    ],
+    "xgb_auroc": [
+      0.8348,
+      0.8226,
+      0.8461
+    ],
+    "xgb_f1": [
+      0.5388,
+      0.5166,
+      0.5588
+    ],
+    "auroc_diff": [
+      0.0764,
+      0.0666,
+      0.0865
+    ],
+    "f1_diff": [
+      0.1455,
+      0.1242,
+      0.1684
+    ],
+    "auroc_CD": [
+      0.9193,
+      0.9002,
+      0.9345
+    ],
+    "auroc_HYP": [
+      0.8448,
+      0.8197,
+      0.8694
+    ],
+    "auroc_MI": [
+      0.9251,
+      0.9129,
+      0.9355
+    ],
+    "auroc_NORM": [
+      0.9384,
+      0.9286,
+      0.9478
+    ],
+    "auroc_STTC": [
+      0.9283,
+      0.9148,
+      0.9394
+    ],
+    "drop_I": [
+      0.009,
+      0.0061,
+      0.0116
+    ],
+    "drop_II": [
+      0.0112,
+      0.0083,
+      0.014
+    ],
+    "drop_III": [
+      0.0047,
+      0.0024,
+      0.0071
+    ],
+    "drop_AVR": [
+      0.0125,
+      0.0092,
+      0.016
+    ],
+    "drop_AVL": [
+      0.0038,
+      0.0018,
+      0.0059
+    ],
+    "drop_AVF": [
+      0.0102,
+      0.0068,
+      0.0138
+    ],
+    "drop_V1": [
+      0.0144,
+      0.01,
+      0.0189
+    ],
+    "drop_V2": [
+      0.0076,
+      0.0051,
+      0.01
+    ],
+    "drop_V3": [
+      0.0045,
+      0.0026,
+      0.0065
+    ],
+    "drop_V4": [
+      0.0046,
+      0.0027,
+      0.0068
+    ],
+    "drop_V5": [
+      0.0069,
+      0.0045,
+      0.0093
+    ],
+    "drop_V6": [
+      0.0115,
+      0.008,
+      0.0148
+    ],
+    "drop_V1_minus_V6": [
+      0.0029,
+      -0.0024,
+      0.0088
+    ]
+  },
+  "calibration": {
+    "cnn": {
+      "CD": {
+        "brier": 0.1412,
+        "mean_predicted": 0.4213,
+        "observed": 0.2298
+      },
+      "HYP": {
+        "brier": 0.1503,
+        "mean_predicted": 0.332,
+        "observed": 0.1214
+      },
+      "MI": {
+        "brier": 0.1428,
+        "mean_predicted": 0.4283,
+        "observed": 0.2549
+      },
+      "NORM": {
+        "brier": 0.0979,
+        "mean_predicted": 0.4533,
+        "observed": 0.4462
+      },
+      "STTC": {
+        "brier": 0.0914,
+        "mean_predicted": 0.2853,
+        "observed": 0.2414
+      }
+    },
+    "xgb": {
+      "CD": {
+        "brier": 0.1086,
+        "mean_predicted": 0.2183,
+        "observed": 0.2298
+      },
+      "HYP": {
+        "brier": 0.0925,
+        "mean_predicted": 0.1129,
+        "observed": 0.1214
+      },
+      "MI": {
+        "brier": 0.1419,
+        "mean_predicted": 0.2461,
+        "observed": 0.2549
+      },
+      "NORM": {
+        "brier": 0.1395,
+        "mean_predicted": 0.461,
+        "observed": 0.4462
+      },
+      "STTC": {
+        "brier": 0.1257,
+        "mean_predicted": 0.2403,
+        "observed": 0.2414
+      }
+    }
+  },
+  "subgroups": {
+    "male": {
+      "records": 1110,
+      "class_counts": {
+        "CD": 266,
+        "HYP": 135,
+        "MI": 297,
+        "NORM": 516,
+        "STTC": 229
+      },
+      "cnn_macro_auroc": 0.9181,
+      "cnn_macro_f1": 0.6941
+    },
+    "female": {
+      "records": 1048,
+      "class_counts": {
+        "CD": 230,
+        "HYP": 127,
+        "MI": 253,
+        "NORM": 447,
+        "STTC": 292
+      },
+      "cnn_macro_auroc": 0.9041,
+      "cnn_macro_f1": 0.6751
+    },
+    "age_under_50": {
+      "records": 521,
+      "class_counts": {
+        "CD": 70,
+        "HYP": 25,
+        "MI": 38,
+        "NORM": 399,
+        "STTC": 43
+      },
+      "cnn_macro_auroc": 0.8969,
+      "cnn_macro_f1": 0.5797
+    },
+    "age_50_to_69": {
+      "records": 875,
+      "class_counts": {
+        "CD": 166,
+        "HYP": 105,
+        "MI": 195,
+        "NORM": 421,
+        "STTC": 198
+      },
+      "cnn_macro_auroc": 0.9047,
+      "cnn_macro_f1": 0.6692
+    },
+    "age_70_plus": {
+      "records": 762,
+      "class_counts": {
+        "CD": 260,
+        "HYP": 132,
+        "MI": 317,
+        "NORM": 143,
+        "STTC": 280
+      },
+      "cnn_macro_auroc": 0.8962,
+      "cnn_macro_f1": 0.6938
+    }
+  }
+}

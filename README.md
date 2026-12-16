@@ -6,6 +6,10 @@ A 1D convolutional neural network that reads raw 12-lead ECG signals and flags s
 
 Built by Om Kadam (Cypress College) for undergraduate research conferences (SCCUR 2026 and NCUR 2027).
 
+## Preprint numbers
+
+The preprint reports the saved checkpoint from a later training run: test macro AUROC 0.911 and macro F1 0.684, with V1, aVR and V6 as the three leads with the largest drop. Those results are in [`results/extra_stats.json`](results/extra_stats.json), produced by `src/extra_stats.py`. The numbers in the rest of this README are from the first training run.
+
 ## Summary
 
 - **Data:** PTB-XL, 21,388 clinical 12-lead ECGs (10 seconds each, 100 Hz), labeled with five diagnostic superclasses.
